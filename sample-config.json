@@ -1,0 +1,17 @@
+{
+  "firstName": "John",
+  "lastName": "Doe",
+  "email": "john.doe@email.com",
+  "phone": "+1 (555) 123-4567",
+  "location": "San Francisco, CA",
+  "linkedin": "https://linkedin.com/in/johndoe",
+  "github": "https://github.com/johndoe",
+  "portfolio": "https://johndoe.dev",
+  "experience": "3-5",
+  "resume": "John Doe\nSoftware Engineer\n\nEXPERIENCE\nSenior Developer at Tech Corp (2021-Present)\n- Led development of web applications using React and Node.js\n- Managed team of 5 developers\n- Improved application performance by 40%\n\nDeveloper at Startup Inc (2019-2021)\n- Built full-stack applications\n- Collaborated with design and product teams\n\nEDUCATION\nBachelor of Science in Computer Science\nUniversity of Technology (2019)\n\nSKILLS\nJavaScript, Python, React, Node.js, AWS, Docker, Git",
+  "coverLetter": "Dear Hiring Manager,\n\nI am writing to express my interest in the {position} position at {company}. With my background in software development and passion for creating innovative solutions, I believe I would be a valuable addition to your team.\n\nIn my current role as a Senior Developer, I have successfully led development teams and delivered high-quality applications that have improved user experience and business outcomes. I am particularly drawn to {company}'s mission and the opportunity to work on challenging technical problems.\n\nI would welcome the opportunity to discuss how my skills and experience align with your needs. Thank you for considering my application.\n\nBest regards,\nJohn Doe",
+  "mistralApiKey": "your-mistral-ai-api-key-here",
+  "mistralModel": "mistral-large-latest",
+  "autoFill": true,
+  "confirmBeforeSubmit": true
+}
